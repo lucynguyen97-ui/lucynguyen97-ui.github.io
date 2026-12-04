@@ -17,7 +17,7 @@ I use Python and public data to answer questions about work, the economy and pub
 
 **What the data showed:** For the nine occupations I compared, there was no consistent pattern. Writers and Authors made up the largest share of New York Claude.ai conversations (2.51%), but their jobs are projected to stay flat (−0.18% by 2034). Data Scientists drew a moderate share (0.45%) and have the fastest projected growth (+25.38%). Hands-on jobs like Bakers and Bartenders barely appear in AI conversations at all.
 
-**What I'd do next:** Adjust for how many people work in each occupation, using its 2024 job count as a share of the state workforce, and widen the analysis beyond nine hand-picked jobs.
+**What I'd do next:** Plot every occupation, not just nine hand-picked ones, to test whether any real trend exists. I'd also adjust for how many people work in each occupation. One caveat stays: the data shows what conversations were *about*, not who had them, so students drafting essays may inflate the numbers for writers.
 
 *Python, pandas, merging datasets, Plotly · Data: NYS Department of Labor, Anthropic Economic Index*
 :::
