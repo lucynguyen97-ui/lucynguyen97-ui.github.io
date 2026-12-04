@@ -6,3 +6,4 @@ _build/
 Lab*.ipynb
 lab*.ipynb
 .venv/
+aei_*.csv
