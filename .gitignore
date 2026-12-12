@@ -7,3 +7,4 @@ Lab*.ipynb
 lab*.ipynb
 .venv/
 aei_*.csv
+ipums_data extract.gz
