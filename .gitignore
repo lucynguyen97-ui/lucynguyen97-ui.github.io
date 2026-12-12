@@ -8,3 +8,8 @@ lab*.ipynb
 .venv/
 aei_*.csv
 ipums_data extract.gz
+nyc_pumas.geojson
+Long_Term_Occupational_Projections_20261203.csv
+NYC Marathon Results_2024.csv
+usa_00014.csv.gz
+usa_00014.xml
